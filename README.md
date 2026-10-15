@@ -7,3 +7,7 @@ I specialize in building systems that bridge the gap between theoretical math an
 ### 📫 Connect with me
 * **Email:** m.enis.97@gmail.com
 * **LinkedIn:** [[LinkedIn]](https://www.linkedin.com/in/enis-sen/)
+
+### 🔗 Links
+* **Google Scholar:** [[Google Scholar]](https://scholar.google.com/citations?user=Gq65DBoAAAAJ&hl=en)
+* **HDMRLib:** [[HDMRLib]](https://github.com/hdmrlib/HDMRLib)
