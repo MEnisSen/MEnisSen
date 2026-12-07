@@ -9,6 +9,6 @@ I specialize in building systems that bridge the gap between theoretical math an
 * **LinkedIn:** [[LinkedIn]](https://www.linkedin.com/in/enis-sen/)
 
 ### 🔗 Links
-* [[menissen.com]](https://menissen.com)
+* **Personal website:** [[menissen.com]](https://menissen.com)
 * **Google Scholar:** [[Google Scholar]](https://scholar.google.com/citations?user=Gq65DBoAAAAJ&hl=en)
 * **HDMRLib:** [[HDMRLib]](https://github.com/hdmrlib/HDMRLib)
